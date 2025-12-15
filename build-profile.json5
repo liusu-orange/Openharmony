@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/ASUS/.ohos/config/openharmony/default_MyApplication4_cUs0Jv6pMDxUisahdSvusUR0smuN5smk_rqcPMtD6HE=.cer",
+          "storePassword": "0000001B64E7A6134C929830B1EE3058D53C13C58AB71DDF3CD4F4EA2F59534674B8C5FF777B7C37963A7D",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B392F1CC9613FD4BD9AEF8C404ABA64CDE2C55174961E0145568E1A35A7C764B4F18728A336D834",
+          "profile": "C:/Users/ASUS/.ohos/config/openharmony/default_MyApplication4_cUs0Jv6pMDxUisahdSvusUR0smuN5smk_rqcPMtD6HE=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/ASUS/.ohos/config/openharmony/default_MyApplication4_cUs0Jv6pMDxUisahdSvusUR0smuN5smk_rqcPMtD6HE=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
